@@ -88,8 +88,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/World/lollypop.git",
-                    "tag": "1.4.48",
-                    "commit": "2884445fbb786ff9daff23fd33b61901ec1128c0",
+                    "tag": "1.4.49",
+                    "commit": "babade717e0a08e14d764a1feb3f796b44c84f83",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
