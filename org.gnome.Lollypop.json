@@ -31,8 +31,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gmime/3.2/gmime-3.2.7.tar.xz",
-                    "sha256": "2aea96647a468ba2160a64e17c6dc6afe674ed9ac86070624a3f584c10737d44",
+                    "url": "https://github.com/jstedfast/gmime/releases/download/3.2.16/gmime-3.2.16.tar.xz",
+                    "sha256": "c633b79e4375f274ae4dfb19a7c7a1a8d687ebd502de39ee3521052068195342",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 13124,
@@ -88,8 +88,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/World/lollypop.git",
-                    "tag": "1.4.48",
-                    "commit": "2884445fbb786ff9daff23fd33b61901ec1128c0",
+                    "tag": "1.4.49",
+                    "commit": "babade717e0a08e14d764a1feb3f796b44c84f83",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
